@@ -1,0 +1,24 @@
+<html>
+    <body>
+        <script>
+            function validate (form){
+                var name=document.myform.name.value;
+                var password=document.myform.password.value;
+                if(name==null || name=="")
+            {
+                alert("Name cant be blank")
+                return false;
+            }
+            else if("password.length<6")
+            {
+                alert("password must be at least 6 characters long.")
+                return false;
+            }
+            }
+        </script>
+    </body>
+<form name="myform" method="post" action="valid.html" onsubmit="return validatform()">
+    Name:<inputtype="text" name ="name"><br/>
+    password:<inputtype="text" password="password"><br/>
+</form>
+</html>
